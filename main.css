@@ -39,5 +39,12 @@
 }
 .button1{
     text-align: center;
-    border-radius: 5px;
+}
+.m1{
+    border-radius: 10px;
+    border: 1px solid rgb(184, 183, 183);
+    margin: 3px;
+}
+.projects{
+    text-align: center;
 }
